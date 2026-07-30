@@ -1,0 +1,6 @@
+{
+  "name": "Angira Assurance Associates",
+  "description": "Unified insurance portfolio manager, plan comparison engine, claim assistance, and secure advisory payment app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

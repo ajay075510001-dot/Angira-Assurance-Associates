@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Golden Shield Outline -->
+    <path
+        android:pathData="M54,22 C68,26 80,24 84,28 C84,54 72,76 54,86 C36,76 24,54 24,28 C28,24 40,26 54,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="22"
+                android:endX="84"
+                android:endY="86"
+                android:type="linear">
+                <item android:color="#FFF59E0B" android:offset="0.0" />
+                <item android:color="#FFD97706" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Dark Shield Layer -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M54,27 C65,30 75,28 78,32 C78,53 68,71 54,79 C40,71 30,53 30,32 C33,28 43,30 54,27 Z" />
+    <!-- Checkmark & Star Icon -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M49,58 L40,49 L43.5,45.5 L49,51 L63.5,36.5 L67,40 Z" />
+</vector>
